@@ -1,15 +1,15 @@
 {
-  "version": "0.3.19",
-  "installer": "typescript/ts-v0.3.19/FootopiaCare-Servidor-Setup-0.3.19.exe",
-  "size": 60766250,
-  "sha256": "d63801c886182cdd17bf3c23e2dc20f63b13f3b99793c1675ce957601bd2fc20",
-  "notes": "Footopia Care 0.3.19\n- Actualiza desde la propia aplicación: aviso de versión nueva, avance de la descarga e instalación sin asistente. Cualquier usuario puede hacerlo.\n- La app Android también se actualiza sola desde internet (Android pide confirmar la instalación).\n- Avisos propios al frente (por ejemplo, «Descartar cambios»), sin los cuadros de Windows.\n- Diseño más limpio: sin franjas de color a la izquierda.\nDesde esta versión el celular se actualiza solo; esta vez instala la APK 0.3.19 a mano.\n",
-  "publishedAt": "2026-11-29T17:20:09.469Z",
+  "version": "0.3.20",
+  "installer": "typescript/ts-v0.3.20/FootopiaCare-Servidor-Setup-0.3.20.exe",
+  "size": 61093641,
+  "sha256": "26bbb4df687179c260d9c462ac16119a432b8e9a772c9c800f5bcebd1d14e6ae",
+  "notes": "Footopia Care 0.3.20\n- Cámara renovada: productos, QR de vinculación y cédula se leen solos, con más formatos y sin lecturas erróneas.\n- La cédula amarilla (PDF417) y la digital (MRZ) se leen con la cámara; linterna en los escáneres.\n- Mejoras de uso: «Agendar cita» y «Registrar consulta», y la cita de hoy desde la ficha del paciente.\nActualiza también el celular a la 0.3.20.\n",
+  "publishedAt": "2026-11-29T20:39:22.175Z",
   "android": {
-    "version": "0.3.19",
-    "versionCode": 319,
-    "apk": "typescript/ts-v0.3.19/FootopiaCare-Android-0.3.19-debug.apk",
-    "size": 24535667,
-    "sha256": "bb8d06b1c4d99900d4a2770316569bb2ed9fa7867b7192631b7c65af8df490a9"
+    "version": "0.3.20",
+    "versionCode": 320,
+    "apk": "typescript/ts-v0.3.20/FootopiaCare-Android-0.3.20-debug.apk",
+    "size": 24728738,
+    "sha256": "6f0f2882d93de46ba4bbbd3425079f7086386f658c35e5e84ff0b234c8a7f809"
   }
 }
