@@ -1,0 +1,8 @@
+{
+  "version": "0.3.17",
+  "installer": "typescript/ts-v0.3.17/FootopiaCare-Servidor-Setup-0.3.17.exe",
+  "size": 60741293,
+  "sha256": "31e4fb74deb454796ce3efdd99e320ae0e57489b3fd365c9b3159f874fee43a2",
+  "notes": "Footopia Care 0.3.17\n- Clientes que no son pacientes: deudas, abonos e historial (desde la 0.3.16).\n- Cuentas por cobrar en Estadísticas, con antigüedad y recordatorio por WhatsApp.\n- Pagos con filtro por fecha y búsqueda que encuentra clientes.\n- Atajos de teclado en el PC (Alt+N nueva cita, Alt+P nuevo paciente, Alt+V nueva venta).\n- Corrección: al elegir paciente en Nueva atención ya no se pierde lo que se estaba escribiendo.\n- Actualizaciones automáticas sin token.\nActualiza también el celular a la 0.3.17.\n",
+  "publishedAt": "2026-11-29T02:18:49.683Z"
+}
