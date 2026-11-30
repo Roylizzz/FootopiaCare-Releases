@@ -1,15 +1,15 @@
 {
-  "version": "0.3.22",
-  "installer": "typescript/ts-v0.3.22/FootopiaCare-Servidor-Setup-0.3.22.exe",
-  "size": 61108016,
-  "sha256": "f9c397336fa78720f7f6aada1122b0056122a2a02409d918ceba377215ec0a1f",
-  "notes": "Footopia Care 0.3.22\n- Celular: corregida la actualización desde la app («La versión publicada no es válida»). Instala esta versión a mano una vez; las siguientes se instalan solas.\n- Productos: botón «Escanear» junto al código al crear o editar un producto; avisa si el código ya es de otro producto.\nActualiza también el PC a la 0.3.22.\n",
-  "publishedAt": "2026-11-30T01:39:50.570Z",
+  "version": "0.3.23",
+  "installer": "typescript/ts-v0.3.23/FootopiaCare-Servidor-Setup-0.3.23.exe",
+  "size": 61105436,
+  "sha256": "b5a5bcb56712d7a69f6f437a854ce7be69c26bf63ab718eb6a7ffeea41ee6ab8",
+  "notes": "Footopia Care 0.3.23\n- Escanear producto: si el código no existe, «Crear producto con este código» y queda listo para vender.\n- Vista «Producto no encontrado» más clara, con el código en grande.\n- Agenda sin citas e Inventario en el celular más cómodos y aprovechando mejor la pantalla.\nActualiza también el celular a la 0.3.23.\n",
+  "publishedAt": "2026-11-30T03:29:32.265Z",
   "android": {
-    "version": "0.3.22",
-    "versionCode": 322,
-    "apk": "typescript/ts-v0.3.22/FootopiaCare-Android-0.3.22-debug.apk",
-    "size": 24729498,
-    "sha256": "1911dec6e0f9e80ba89f7e1f1a8b5c426f547e14921727ff8f7f21c275dd5026"
+    "version": "0.3.23",
+    "versionCode": 323,
+    "apk": "typescript/ts-v0.3.23/FootopiaCare-Android-0.3.23-debug.apk",
+    "size": 24731370,
+    "sha256": "7f8682d7f66b965c8cc1f139fb2aa67dd16e3b4851d9bc55c3220c45a3288ca8"
   }
 }
