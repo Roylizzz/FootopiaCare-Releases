@@ -1,15 +1,15 @@
 {
-  "version": "0.3.21",
-  "installer": "typescript/ts-v0.3.21/FootopiaCare-Servidor-Setup-0.3.21.exe",
-  "size": 61098697,
-  "sha256": "26952d7a9bd12f83010616b17ca0440366c9a232aaa03217173f2f2c2fbb2e49",
-  "notes": "Footopia Care 0.3.21\n- Cédula en el celular: la digital (tres líneas) ya se lee por cámara y por foto importada; antes la app de Android no encontraba el modelo de lectura.\n- Escáner de cédula ajustado a la pantalla del celular: el visor y los controles quedan a la vista.\n- Linterna sobre el visor en el escáner de productos y ajustes de pantalla en Usuarios y Tareas.\nActualiza también el celular a la 0.3.21.\n",
-  "publishedAt": "2026-11-30T00:40:09.130Z",
+  "version": "0.3.22",
+  "installer": "typescript/ts-v0.3.22/FootopiaCare-Servidor-Setup-0.3.22.exe",
+  "size": 61108016,
+  "sha256": "f9c397336fa78720f7f6aada1122b0056122a2a02409d918ceba377215ec0a1f",
+  "notes": "Footopia Care 0.3.22\n- Celular: corregida la actualización desde la app («La versión publicada no es válida»). Instala esta versión a mano una vez; las siguientes se instalan solas.\n- Productos: botón «Escanear» junto al código al crear o editar un producto; avisa si el código ya es de otro producto.\nActualiza también el PC a la 0.3.22.\n",
+  "publishedAt": "2026-11-30T01:39:50.570Z",
   "android": {
-    "version": "0.3.21",
-    "versionCode": 321,
-    "apk": "typescript/ts-v0.3.21/FootopiaCare-Android-0.3.21-debug.apk",
-    "size": 24729006,
-    "sha256": "dda11791271bedb6406e77e1bdd234df620d9d2e46675856366f0856035a787a"
+    "version": "0.3.22",
+    "versionCode": 322,
+    "apk": "typescript/ts-v0.3.22/FootopiaCare-Android-0.3.22-debug.apk",
+    "size": 24729498,
+    "sha256": "1911dec6e0f9e80ba89f7e1f1a8b5c426f547e14921727ff8f7f21c275dd5026"
   }
 }
