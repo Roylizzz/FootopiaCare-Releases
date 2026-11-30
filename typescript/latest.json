@@ -1,15 +1,15 @@
 {
-  "version": "0.3.24",
-  "installer": "typescript/ts-v0.3.24/FootopiaCare-Servidor-Setup-0.3.24.exe",
-  "size": 61108614,
-  "sha256": "fc74992c24d7b4189f378cb4de4fad3e9bec8015fc4e33f9b9daac9287f12552",
-  "notes": "Footopia Care 0.3.24\n- Desde la app del celular ya puedes actualizar también el PC vinculado (Mi cuenta → PC vinculado).\n- La web del PC, también abierta desde el celular, sigue pudiendo actualizar el PC.\nActualiza también el celular a la 0.3.24.\n",
-  "publishedAt": "2026-11-30T03:51:14.843Z",
+  "version": "0.3.25",
+  "installer": "typescript/ts-v0.3.25/FootopiaCare-Servidor-Setup-0.3.25.exe",
+  "size": 61111276,
+  "sha256": "51bfce43bbb7182bf637e22479b395db895fd5d760f073ca9c78232a2feb15b9",
+  "notes": "Footopia Care 0.3.25\n- El PC consume menos cuando nadie lo usa (servidor en reposo, Monitor más liviano).\n- Pantallas vacías iguales en todas las vistas, con su botón de acción.\n- «Agendar cita» en negrita en el menú Más.\nActualiza también el celular a la 0.3.25.\n",
+  "publishedAt": "2026-11-30T04:22:06.434Z",
   "android": {
-    "version": "0.3.24",
-    "versionCode": 324,
-    "apk": "typescript/ts-v0.3.24/FootopiaCare-Android-0.3.24-debug.apk",
-    "size": 24732734,
-    "sha256": "e169d770969f1b15ea12a9762bba4364d2acb65b9d3029c1c9f9a74655cbfa7b"
+    "version": "0.3.25",
+    "versionCode": 325,
+    "apk": "typescript/ts-v0.3.25/FootopiaCare-Android-0.3.25-debug.apk",
+    "size": 24734703,
+    "sha256": "90a791456a71bb171c0c2c178852a6cd0b777548d0df8c2abd67c37c159f6767"
   }
 }
