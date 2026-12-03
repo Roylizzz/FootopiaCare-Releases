@@ -1,11 +1,11 @@
 {
   "android": {
-    "version": "0.3.37",
-    "versionCode": 337,
-    "apk": "typescript/ts-v0.3.37/FootopiaCare-Android-0.3.37-release.apk",
+    "version": "0.3.38",
+    "versionCode": 338,
+    "apk": "typescript/ts-v0.3.38/FootopiaCare-Android-0.3.38-release.apk",
     "size": 25372706,
-    "sha256": "42b1264dd157f7839e09ea860d6d1af5c67e07688923f325ca07857d65d56d4b"
+    "sha256": "6fdbf9532be7069d29f35714f27d15c9f002894ac0de3e23c7fae0bf2888d7e5"
   },
-  "notes": "Ficha compacta al escanear productos en móvil y escritorio.",
-  "publishedAt": "2026-12-03T22:36:34Z"
+  "notes": "Mejoras de acceso HTTPS local y configuración de firewall del Monitor. APK Android de producción compatible con la actualización desde la app.",
+  "publishedAt": "2026-12-03T23:09:53Z"
 }
