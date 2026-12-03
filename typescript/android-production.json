@@ -1,0 +1,10 @@
+{
+  "notes": "APK de distribución firmado para Android. No sustituye al APK de desarrollo. Windows no cambia.",
+  "android": {
+    "version": "0.3.30",
+    "versionCode": 330,
+    "apk": "typescript/ts-v0.3.30/FootopiaCare-Android-0.3.30-release.apk",
+    "size": 25335033,
+    "sha256": "77cd165831c85dc07162d9945b66c44cb1603afb6c9be8599998bcb88637bb25"
+  }
+}
