@@ -1,12 +1,11 @@
 {
-  "version": "0.3.34",
-  "publishedAt": "2026-12-03T20:05:18Z",
-  "notes": "Reportes detallados en Excel y PDF, abonos con referencia aparte, mejoras de navegación y descuento de referidos aplicado al recibir el pago de la cita.",
   "android": {
-    "version": "0.3.34",
-    "versionCode": 334,
-    "apk": "typescript/ts-v0.3.34/FootopiaCare-Android-0.3.34-release.apk",
-    "size": 25347888,
-    "sha256": "44748d3fc913aba463abee3a84b7aaca1d4b6727c9bb22b6beb669b977426775"
-  }
+    "version": "0.3.35",
+    "versionCode": 335,
+    "apk": "typescript/ts-v0.3.35/FootopiaCare-Android-0.3.35-release.apk",
+    "size": 25368519,
+    "sha256": "0217698b1428a400917f46011eb6e14f87575d35872060028960352d75141dc2"
+  },
+  "notes": "Copias locales en tres horarios, mensajes de WhatsApp mejorados y corrección de los bordes y títulos en los correos.",
+  "publishedAt": "2026-12-03T21:23:42Z"
 }
