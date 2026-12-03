@@ -1,1 +1,11 @@
-ewogICJhbmRyb2lkIjogewogICAgInZlcnNpb24iOiAiMC4zLjM2IiwKICAgICJ2ZXJzaW9uQ29kZSI6IDMzNiwKICAgICJhcGsiOiAidHlwZXNjcmlwdC90cy12MC4zLjM2L0Zvb3RvcGlhQ2FyZS1BbmRyb2lkLTAuMy4zNi1yZWxlYXNlLmFwayIsCiAgICAic2l6ZSI6IDI1MzY4NTE5LAogICAgInNoYTI1NiI6ICJlZWFkZWRmNDE4OWIwZTM2MmU5ODE4MDdhNmI5YzliYWIzYjkyMmFlODFjNjljYWQ5MGNkZTE0ZDMzZmZhMDU4IgogIH0sCiAgIm5vdGVzIjogIkNvcGlhcyBsb2NhbGVzLCBhdmlzb3MgbWFudWFsZXMgZGUgV2hhdHNBcHAgeSBhanVzdGVzIHZpc3VhbGVzIGVuIGxvcyBjb3JyZW9zLiIsCiAgInB1Ymxpc2hlZEF0IjogIjIwMjYtMTItMDNUMjE6NDA6NTJaIgp9Cg==
+{
+  "android": {
+    "version": "0.3.36",
+    "versionCode": 336,
+    "apk": "typescript/ts-v0.3.36/FootopiaCare-Android-0.3.36-release.apk",
+    "size": 25368519,
+    "sha256": "eeadedf4189b0e362e981807a6b9c9bab3b922ae81c69cad90cde14d33ffa058"
+  },
+  "notes": "Copias locales, avisos manuales de WhatsApp y ajustes visuales en los correos.",
+  "publishedAt": "2026-12-03T21:40:52Z"
+}
