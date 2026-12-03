@@ -1,0 +1,4 @@
+d9552bf1758d82b154dffcb2af406cff1a316552fec46f044a64ee6c6451500c  FootopiaCare-Android-0.3.28-debug.apk
+f1eb8f066dcaeae1e95bee7566cb72d28e51b2332ad923aaeff411b077ebc4fa  FootopiaCare-Monitor-0.3.28-win-x64.zip
+302a1161ad04bb5a2f2bcb02a684daab292b6ae10f1ce94a2d6ae3f045c651cf  FootopiaCare-Servidor-0.3.28-win-x64.zip
+de1e360c2a34d02cb28261718908e77a76a83ad9b950881f3b27de604eedf107  FootopiaCare-Servidor-Setup-0.3.28.exe

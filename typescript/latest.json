@@ -1,15 +1,15 @@
 {
-  "version": "0.3.27",
-  "installer": "typescript/ts-v0.3.27/FootopiaCare-Servidor-Setup-0.3.27.exe",
-  "size": 66708507,
-  "sha256": "dab3372235e6a57b23db62b01baead0b84911a732c3357566338c3b83feaf3c2",
-  "notes": "# Footopia Care 0.3.27\n\n- Expediente con el diseño de Footopia Care y acceso directo a cada consentimiento firmado dentro del PDF.\n- Hoja de información que reúne el perfil del paciente y la última ficha técnica de uñas. Se puede consultar y exportar desde la ficha.\n- En Android, sincronización manual desde la cabecera y estado de la próxima sincronización en Inicio.\n- Mejoras en correos operativos, pestañas móviles y edición de importes.\n\nActualiza Windows y Android a la misma versión. El instalador y el Monitor incluyen el mismo APK disponible como descarga por separado.\r\nLa barra de filtros de Pacientes se mantiene estable al buscar y abrir una ficha.\r\n",
-  "publishedAt": "2026-12-03T02:56:55.027Z",
+  "version": "0.3.28",
+  "installer": "typescript/ts-v0.3.28/FootopiaCare-Servidor-Setup-0.3.28.exe",
+  "size": 66706220,
+  "sha256": "de1e360c2a34d02cb28261718908e77a76a83ad9b950881f3b27de604eedf107",
+  "notes": "# Footopia Care 0.3.28\n\n- Al escanear la cédula, los datos aparecen directamente en los campos del alta. Se retiraron el recuadro y la casilla de revisión.\n- Se retiró el enlace «Saltar al contenido principal» de Nuevo paciente.\n\nActualiza Windows y Android a la 0.3.28. El instalador y el Monitor incluyen el mismo APK de la descarga independiente.\n",
+  "publishedAt": "2026-12-03T03:35:30.869Z",
   "android": {
-    "version": "0.3.27",
-    "versionCode": 327,
-    "apk": "typescript/ts-v0.3.27/FootopiaCare-Android-0.3.27-debug.apk",
-    "size": 27926369,
-    "sha256": "487fc26be595befa92c7ba7c3f566ad7cec353cd2610b672141cc7fe3affcedf"
+    "version": "0.3.28",
+    "versionCode": 328,
+    "apk": "typescript/ts-v0.3.28/FootopiaCare-Android-0.3.28-debug.apk",
+    "size": 27566223,
+    "sha256": "d9552bf1758d82b154dffcb2af406cff1a316552fec46f044a64ee6c6451500c"
   }
 }
