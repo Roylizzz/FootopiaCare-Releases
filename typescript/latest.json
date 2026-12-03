@@ -1,15 +1,15 @@
 {
-  "version": "0.3.25",
-  "installer": "typescript/ts-v0.3.25/FootopiaCare-Servidor-Setup-0.3.25.exe",
-  "size": 61111276,
-  "sha256": "51bfce43bbb7182bf637e22479b395db895fd5d760f073ca9c78232a2feb15b9",
-  "notes": "Footopia Care 0.3.25\n- El PC consume menos cuando nadie lo usa (servidor en reposo, Monitor más liviano).\n- Pantallas vacías iguales en todas las vistas, con su botón de acción.\n- «Agendar cita» en negrita en el menú Más.\nActualiza también el celular a la 0.3.25.\n",
-  "publishedAt": "2026-11-30T04:22:06.434Z",
+  "version": "0.3.27",
+  "installer": "typescript/ts-v0.3.27/FootopiaCare-Servidor-Setup-0.3.27.exe",
+  "size": 66708507,
+  "sha256": "dab3372235e6a57b23db62b01baead0b84911a732c3357566338c3b83feaf3c2",
+  "notes": "# Footopia Care 0.3.27\n\n- Expediente con el diseño de Footopia Care y acceso directo a cada consentimiento firmado dentro del PDF.\n- Hoja de información que reúne el perfil del paciente y la última ficha técnica de uñas. Se puede consultar y exportar desde la ficha.\n- En Android, sincronización manual desde la cabecera y estado de la próxima sincronización en Inicio.\n- Mejoras en correos operativos, pestañas móviles y edición de importes.\n\nActualiza Windows y Android a la misma versión. El instalador y el Monitor incluyen el mismo APK disponible como descarga por separado.\r\nLa barra de filtros de Pacientes se mantiene estable al buscar y abrir una ficha.\r\n",
+  "publishedAt": "2026-12-03T02:56:55.027Z",
   "android": {
-    "version": "0.3.25",
-    "versionCode": 325,
-    "apk": "typescript/ts-v0.3.25/FootopiaCare-Android-0.3.25-debug.apk",
-    "size": 24734703,
-    "sha256": "90a791456a71bb171c0c2c178852a6cd0b777548d0df8c2abd67c37c159f6767"
+    "version": "0.3.27",
+    "versionCode": 327,
+    "apk": "typescript/ts-v0.3.27/FootopiaCare-Android-0.3.27-debug.apk",
+    "size": 27926369,
+    "sha256": "487fc26be595befa92c7ba7c3f566ad7cec353cd2610b672141cc7fe3affcedf"
   }
 }
