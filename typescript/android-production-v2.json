@@ -1,11 +1,1 @@
-{
-  "android": {
-    "version": "0.3.35",
-    "versionCode": 335,
-    "apk": "typescript/ts-v0.3.35/FootopiaCare-Android-0.3.35-release.apk",
-    "size": 25368519,
-    "sha256": "0217698b1428a400917f46011eb6e14f87575d35872060028960352d75141dc2"
-  },
-  "notes": "Copias locales en tres horarios, mensajes de WhatsApp mejorados y corrección de los bordes y títulos en los correos.",
-  "publishedAt": "2026-12-03T21:23:42Z"
-}
+ewogICJhbmRyb2lkIjogewogICAgInZlcnNpb24iOiAiMC4zLjM2IiwKICAgICJ2ZXJzaW9uQ29kZSI6IDMzNiwKICAgICJhcGsiOiAidHlwZXNjcmlwdC90cy12MC4zLjM2L0Zvb3RvcGlhQ2FyZS1BbmRyb2lkLTAuMy4zNi1yZWxlYXNlLmFwayIsCiAgICAic2l6ZSI6IDI1MzY4NTE5LAogICAgInNoYTI1NiI6ICJlZWFkZWRmNDE4OWIwZTM2MmU5ODE4MDdhNmI5YzliYWIzYjkyMmFlODFjNjljYWQ5MGNkZTE0ZDMzZmZhMDU4IgogIH0sCiAgIm5vdGVzIjogIkNvcGlhcyBsb2NhbGVzLCBhdmlzb3MgbWFudWFsZXMgZGUgV2hhdHNBcHAgeSBhanVzdGVzIHZpc3VhbGVzIGVuIGxvcyBjb3JyZW9zLiIsCiAgInB1Ymxpc2hlZEF0IjogIjIwMjYtMTItMDNUMjE6NDA6NTJaIgp9Cg==
