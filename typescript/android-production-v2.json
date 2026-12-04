@@ -1,11 +1,11 @@
 {
   "android": {
-    "version": "0.3.40",
-    "versionCode": 340,
-    "apk": "typescript/ts-v0.3.40/FootopiaCare-Android-0.3.40-release.apk",
+    "version": "0.3.41",
+    "versionCode": 341,
+    "apk": "typescript/ts-v0.3.41/FootopiaCare-Android-0.3.41-release.apk",
     "size": 24569996,
-    "sha256": "aa1c9f39affa4679a714dc4e2d12d931959399f86a1a1e0779e8a6d4cc714670"
+    "sha256": "2d04f2d1b7a8e3d7291bcb1541101ae8f1db5fae452d3a9a51eccad8909abf4d"
   },
-  "notes": "Inventario móvil con filtro rápido de stock bajo; carga de tonos con marca, código y existencias por tono. La ficha de escaneo muestra la foto y el círculo del color por separado.",
-  "publishedAt": "2026-12-04T22:48:53Z"
+  "notes": "Actualización de producción 0.3.41 con la misma firma Android. El Monitor 0.3.41 incluye este APK.",
+  "publishedAt": "2026-12-04T23:07:11Z"
 }
