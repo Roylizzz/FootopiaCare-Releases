@@ -1,11 +1,11 @@
 {
   "android": {
-    "version": "0.3.42",
-    "versionCode": 342,
-    "apk": "typescript/ts-v0.3.42/FootopiaCare-Android-0.3.42-release.apk",
-    "size": 24569996,
-    "sha256": "9d00b56c15b601aa2fe59bf5944162f6ab141379a97f12fc7e5a110bde2ae3e6"
+    "version": "0.3.43",
+    "versionCode": 343,
+    "apk": "typescript/ts-v0.3.43/FootopiaCare-Android-0.3.43-release.apk",
+    "size": 25434854,
+    "sha256": "ea037d9c9babc940dc58ea829acd31f9c635325413374b8b5ba0645e1d0a4de3"
   },
-  "notes": "- Señala el color directamente en la foto grande al tomarla y guarda el tono sin otro paso.\n- El formulario de tonos mantiene visibles Guardar y Cerrar al recorrer listas largas.\n- Android de producción ya no muestra el aviso de desarrollo.\n",
-  "publishedAt": "2026-12-04T23:31:30Z"
+  "notes": "- Agenda: una cita admite varios servicios y muestra el desglose y el total antes de confirmar.\n- Formularios: se protege el borrador al volver atrás y se muestran los errores junto al campo.\n- Inventario: acciones táctiles, botones con colores según su función y mejoras de legibilidad en móvil y PC.\n- Android: corregida la creación de copias locales; la pantalla indica si el intento falló.\n- El instalador de Windows incluye el Monitor y el mismo APK de producción de esta versión.",
+  "publishedAt": "2026-12-05T15:27:45.981Z"
 }
