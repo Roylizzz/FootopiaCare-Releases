@@ -1,11 +1,11 @@
 {
   "android": {
-    "version": "0.3.43",
-    "versionCode": 343,
-    "apk": "typescript/ts-v0.3.43/FootopiaCare-Android-0.3.43-release.apk",
-    "size": 25434854,
-    "sha256": "ea037d9c9babc940dc58ea829acd31f9c635325413374b8b5ba0645e1d0a4de3"
+    "version": "0.3.44",
+    "versionCode": 344,
+    "apk": "typescript/ts-v0.3.44/FootopiaCare-Android-0.3.44-release.apk",
+    "size": 25438950,
+    "sha256": "4ee5e6d045de224332bbd0e8f86f7c710391da5a9ed4f70abeb9f106e2a9a84d"
   },
-  "notes": "- Agenda: una cita admite varios servicios y muestra el desglose y el total antes de confirmar.\n- Formularios: se protege el borrador al volver atrás y se muestran los errores junto al campo.\n- Inventario: acciones táctiles, botones con colores según su función y mejoras de legibilidad en móvil y PC.\n- Android: corregida la creación de copias locales; la pantalla indica si el intento falló.\n- El instalador de Windows incluye el Monitor y el mismo APK de producción de esta versión.",
-  "publishedAt": "2026-12-05T15:27:45.981Z"
+  "notes": "- Alta de pacientes: resumen editable por secciones antes de guardar.\n- Agenda: para citas de hoy se sugiere el siguiente cuarto de hora.\n- Consulta y ficha clínica: acceso más visible a las fotografías y comparación ampliada, lado a lado en PC y alternable en el celular.\n- Inventario: al agregar varios tonos, cada uno puede tener su código de barras y su propia foto.\n- El instalador de Windows incluye el Monitor y el mismo APK de producción de esta versión.",
+  "publishedAt": "2026-12-05T16:00:30.180Z"
 }
