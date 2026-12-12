@@ -1,11 +1,11 @@
 {
   "android": {
-    "version": "0.3.45",
-    "versionCode": 345,
-    "apk": "typescript/ts-v0.3.45/FootopiaCare-Android-0.3.45-release.apk",
-    "size": 25438950,
-    "sha256": "6536983dcfaf11fd886526be62d17b85907ea69d4be3ba188543e3f1cebd3dc4"
+    "version": "0.3.47",
+    "versionCode": 347,
+    "apk": "typescript/ts-v0.3.47/FootopiaCare-Android-0.3.47-release.apk",
+    "size": 25424647,
+    "sha256": "831bcde385c8114f298d751ce84845eb03fcf43d349ce0f8ced0fa4cb10d9dbc"
   },
-  "notes": "### Inventario\n- Distintos productos o tonos pueden compartir el código de barras del empaque sin mezclar su stock.\n- Al escanear un QR o código de barras compartido, elige el producto correcto entre las coincidencias, con foto, tono y existencias.\n",
-  "publishedAt": "2026-12-05T21:38:11.464Z"
+  "notes": "Footopia Care 0.3.47 · actualización para Android y Windows.",
+  "publishedAt": "2026-12-12T19:58:05Z"
 }
